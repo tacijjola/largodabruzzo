@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Argo — Wine Farm, Abruzzo</title>
+  <meta name="description" content="L'Argo is a wine farm in Abruzzo, Italy. A place of arrival after a long journey. Wine, nature, silence." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind output -->
+  <link rel="stylesheet" href="./src/output.css" />
+</head>
+
+<body class="bg-cream text-bark">
+
+  <!-- ── NAVIGATION ── -->
+  <header class="fixed top-0 left-0 right-0 z-50 px-8 py-6 flex items-center justify-between">
+    <!-- Logo / Name -->
+    <a href="/" class="font-serif text-xl tracking-wide text-bark hover:text-olive transition-colors">
+      L'Argo
+    </a>
+
+    <!-- Nav links -->
+    <nav class="hidden md:flex items-center gap-10">
+      <a href="#storia" class="nav-link">Story</a>
+      <a href="#vino" class="nav-link">Wine</a>
+      <a href="#luogo" class="nav-link">The Place</a>
+      <a href="#contatti" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Mobile menu (placeholder) -->
+    <button class="md:hidden font-sans text-xs tracking-widest uppercase text-bark">Menu</button>
+  </header>
+
+
+  <!-- ── HERO ── -->
+  <section class="relative min-h-screen flex flex-col items-center justify-center text-center px-6">
+
+    <!-- Background overlay (replace with your photo later) -->
+    <div class="absolute inset-0 bg-stone/10"></div>
+
+    <!-- Hero content -->
+    <div class="relative z-10 max-w-3xl mx-auto">
+      <p class="section-label mb-6">Abruzzo, Italy</p>
+
+      <h1 class="font-serif font-light text-6xl md:text-8xl text-bark leading-none mb-6">
+        L'Argo
+      </h1>
+
+      <p class="font-serif italic text-xl md:text-2xl text-stone mb-4">
+        <em>Largo d'Abruzzo</em>
+      </p>
+
+      <div class="w-12 h-px bg-olive mx-auto my-8"></div>
+
+      <p class="font-sans font-light text-base md:text-lg text-bark/80 max-w-md mx-auto leading-relaxed mb-12">
+        Not an escape. A passage into something more real.
+        Wine, land, silence — Abruzzo.
+      </p>
+
+      <a href="#storia" class="btn-primary">
+        Discover
+      </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+      <span class="font-sans text-xs tracking-widest uppercase text-stone">Scroll</span>
+      <div class="w-px h-8 bg-stone/40"></div>
+    </div>
+  </section>
+
+
+  <!-- ── STORIA ── -->
+  <section id="storia" class="py-32 px-6 max-w-4xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- Text -->
+      <div>
+        <p class="section-label mb-6">The Story</p>
+        <h2 class="font-serif font-light text-4xl md:text-5xl text-bark leading-tight mb-8">
+          A ship that carries.<br />
+          <em>A place that waits.</em>
+        </h2>
+        <p class="font-sans font-light text-bark/70 leading-relaxed mb-6">
+          In ancient Greece, the Argo was no ordinary vessel. Built with divine
+          timber and guided by the gods, it carried its crew toward something
+          of great value — not just a destination, but a transformation.
+        </p>
+        <p class="font-sans font-light text-bark/70 leading-relaxed mb-8">
+          This is L'Argo. Not a loud destination, but a quiet vessel —
+          a farm in Abruzzo that receives those who have walked long
+          and are ready for something real.
+        </p>
+        <a href="#vino" class="btn-primary">Our wine</a>
+      </div>
+
+      <!-- Decorative element (replace with image later) -->
+      <div class="aspect-[3/4] bg-sage/20 flex items-center justify-center">
+        <p class="font-serif italic text-stone text-lg">[ Foto del vigneto ]</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ── VINO ── -->
+  <section id="vino" class="py-32 bg-bark text-cream">
+    <div class="px-6 max-w-5xl mx-auto text-center">
+      <p class="section-label mb-6 text-stone">The Wine</p>
+      <h2 class="font-serif font-light text-4xl md:text-6xl text-cream leading-tight mb-8">
+        Deep roots.<br />
+        <em>Honest wine.</em>
+      </h2>
+      <div class="w-12 h-px bg-olive mx-auto mb-16"></div>
+
+      <!-- Wine cards -->
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card 1 -->
+        <div class="border border-cream/20 p-8 text-left hover:border-olive transition-colors duration-300">
+          <div class="aspect-square bg-wine/20 mb-6 flex items-center justify-center">
+            <p class="font-serif italic text-stone text-sm">[ Foto bottiglia ]</p>
+          </div>
+          <p class="section-label mb-2 text-stone">Red</p>
+          <h3 class="font-serif text-2xl text-cream mb-3">Montepulciano<br />d'Abruzzo</h3>
+          <p class="font-sans text-sm text-cream/60 leading-relaxed">
+            Intense and warm, with the full character of the Abruzzo land.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="border border-cream/20 p-8 text-left hover:border-olive transition-colors duration-300">
+          <div class="aspect-square bg-sage/20 mb-6 flex items-center justify-center">
+            <p class="font-serif italic text-stone text-sm">[ Bottle photo ]</p>
+          </div>
+          <p class="section-label mb-2 text-stone">White</p>
+          <h3 class="font-serif text-2xl text-cream mb-3">Trebbiano<br />d'Abruzzo</h3>
+          <p class="font-sans text-sm text-cream/60 leading-relaxed">
+            Fresh and mineral, carrying the light of the hillsides.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="border border-cream/20 p-8 text-left hover:border-olive transition-colors duration-300">
+          <div class="aspect-square bg-terracotta/20 mb-6 flex items-center justify-center">
+            <p class="font-serif italic text-stone text-sm">[ Bottle photo ]</p>
+          </div>
+          <p class="section-label mb-2 text-stone">Rosé</p>
+          <h3 class="font-serif text-2xl text-cream mb-3">Cerasuolo<br />d'Abruzzo</h3>
+          <p class="font-sans text-sm text-cream/60 leading-relaxed">
+            Elegant and lingering — a rose in the glass.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── IL LUOGO ── -->
+  <section id="luogo" class="py-32 px-6 max-w-4xl mx-auto text-center">
+    <p class="section-label mb-6">The Place</p>
+    <h2 class="font-serif font-light text-4xl md:text-5xl text-bark leading-tight mb-8">
+      Abruzzo.<br />
+      <em>Where the journey ends and begins again.</em>
+    </h2>
+    <div class="w-12 h-px bg-olive mx-auto mb-12"></div>
+    <p class="font-sans font-light text-bark/70 max-w-xl mx-auto leading-relaxed mb-16">
+      Among vineyards and woodland, L'Argo is a farm that doesn't announce itself — it is felt.
+      A place with no hurry. That waits for those who are truly ready to arrive.
+    </p>
+
+    <!-- Placeholder image grid -->
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 mb-12">
+      <div class="aspect-square bg-sage/20 col-span-2 md:col-span-1 md:row-span-2"></div>
+      <div class="aspect-square bg-olive/20"></div>
+      <div class="aspect-square bg-terracotta/20"></div>
+      <div class="aspect-square bg-stone/20"></div>
+      <div class="aspect-square bg-bark/10"></div>
+    </div>
+
+    <a href="#contatti" class="btn-primary">Come and find us</a>
+  </section>
+
+
+  <!-- ── CONTATTI ── -->
+  <section id="contatti" class="py-32 bg-olive/10">
+    <div class="px-6 max-w-2xl mx-auto text-center">
+      <p class="section-label mb-6">Contact</p>
+      <h2 class="font-serif font-light text-4xl text-bark mb-4">
+        Ready to arrive?
+      </h2>
+      <p class="font-sans font-light text-bark/70 mb-12 leading-relaxed">
+        Write to us to arrange a visit, order wine, or simply
+        to find out more about L'Argo.
+      </p>
+
+      <form class="space-y-4 text-left">
+        <div>
+          <input
+            type="text"
+            placeholder="Your name"
+            class="w-full bg-transparent border border-bark/30 px-4 py-3 font-sans text-sm text-bark placeholder-stone focus:outline-none focus:border-olive transition-colors"
+          />
+        </div>
+        <div>
+          <input
+            type="email"
+            placeholder="Your email"
+            class="w-full bg-transparent border border-bark/30 px-4 py-3 font-sans text-sm text-bark placeholder-stone focus:outline-none focus:border-olive transition-colors"
+          />
+        </div>
+        <div>
+          <textarea
+            rows="4"
+            placeholder="Your message"
+            class="w-full bg-transparent border border-bark/30 px-4 py-3 font-sans text-sm text-bark placeholder-stone focus:outline-none focus:border-olive transition-colors resize-none"
+          ></textarea>
+        </div>
+        <div class="pt-2">
+          <button type="submit" class="btn-primary w-full text-center">
+            Send message
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-16 pt-8 border-t border-bark/10">
+        <p class="font-sans text-sm text-stone">
+          Abruzzo, Italia &nbsp;·&nbsp;
+          <a href="mailto:hello@largodabruzzo.it" class="hover:text-olive transition-colors">hello@largodabruzzo.it</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── FOOTER ── -->
+  <footer class="py-8 px-6 border-t border-bark/10 flex flex-col md:flex-row items-center justify-between gap-4">
+    <p class="font-serif text-bark/60 text-sm">
+      © 2026 L'Argo — Largo d'Abruzzo
+    </p>
+    <p class="font-sans text-xs tracking-widest uppercase text-stone">
+      A ship. A land. A return.
+    </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "largodabruzzo",
+  "version": "1.0.0",
+  "description": "L'Argo — Wine Farm, Abruzzo",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css",
+    "watch": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
