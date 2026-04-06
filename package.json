@@ -4,7 +4,8 @@
   "description": "L'Argo — Wine Farm, Abruzzo",
   "scripts": {
     "build": "tailwindcss -i ./src/input.css -o ./src/output.css",
-    "watch": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+    "watch": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "vercel-build": ""
   },
   "devDependencies": {
     "tailwindcss": "^3.4.0"
