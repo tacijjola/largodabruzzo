@@ -1,13 +1,7 @@
 {
   "name": "largodabruzzo",
-  "version": "1.0.0",
-  "description": "L'Argo — Wine Farm, Abruzzo",
-  "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./src/output.css",
-    "watch": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
-    "vercel-build": ""
-  },
-  "devDependencies": {
-    "tailwindcss": "^3.4.0"
-  }
+  "version": "2.0.0",
+  "description": "L'Argo — wine and olive farm, Carunchio, Abruzzo. Static site, no build step.",
+  "scripts": { "start": "npx serve ." },
+  "private": true
 }

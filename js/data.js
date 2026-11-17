@@ -1,0 +1,157 @@
+/* L'Argo — content data (DRAFT copy). Edit text here; pages read it automatically. */
+window.LARGO = {};
+
+/* ---------- UI strings (EN / IT / PL). Anything without a key stays in English. ---------- */
+LARGO.i18n = {
+  en: {
+    "nav.home":"Home","nav.wine":"Wine & Oil","nav.place":"The Place","nav.region":"The Region","nav.notes":"Field Notes","nav.season":"The Season","nav.contact":"Contact",
+    "home.label":"Abruzzo, Italy","home.tag":"Not an escape. A passage into something more real. Wine, oil, land, silence.","home.cta":"Discover","scroll":"Scroll",
+    "story.label":"The Story","story.h":"A ship that carries.<br><em>A place that waits.</em>",
+    "story.p1":"In ancient Greece, the Argo was no ordinary vessel. Built with divine timber and guided by the gods, it carried its crew toward something of great value — not just a destination, but a transformation.",
+    "story.p2":"This is L'Argo. Not a loud destination, but a quiet vessel — a farm in Abruzzo that receives those who have walked long and are ready for something real.",
+    "make.label":"What we make","make.h":"From the same hillside.","make.wine":"Wine","make.wine.p":"Red, white and rosato, in small quantity.","make.oil":"Olive oil","make.oil.p":"Pressed in Carunchio. Fresh, warm, spicy.","make.table":"At the table","make.table.p":"Arrosticini, pizza, passata. What the farm feeds us.",
+    "season.label":"The Season","season.h":"The year, turning.","season.p":"Pruning, budbreak, harvest, pressing. Follow the farm month by month in a calendar you can turn.","season.cta":"See the season",
+    "region.label":"The Region","region.h":"Monti Frentani.<br><em>Valle del Trigno.</em>","region.p":"L'Argo sits in Carunchio, in the hills between the Treste and the Trigno. A territory of old villages, rivers and slow food, and one we want to share.","region.cta":"Explore the region",
+    "gal.label":"Moments","contact.label":"Contact","contact.h":"Ready to arrive?","contact.p":"Write to us to arrange a visit, order wine or oil, or simply to find out more about L'Argo.",
+    "f.name":"Your name","f.email":"Your email","f.msg":"Your message","f.send":"Send message","f.about":"I'm writing about","f.visit":"A visit","f.wine":"Wine","f.oil":"Olive oil","f.other":"Something else",
+    "f.ok":"Your email app should open with the message ready. If it doesn't, write to us directly at the address below.",
+    "wine.label":"Wine & Oil","wine.h":"Honest wine.<br><em>Fresh oil.</em>","wine.p":"Small quantities, made by hand. Wines are listed by vintage.","wine.draft":"Draft copy — details in square brackets are still to be confirmed.",
+    "wine.oil.label":"Olive oil","wine.enq":"Enquire about this","now":"Available now","soon":"May 2027 (to confirm)",
+    "k.blend":"Blend","k.vintage":"Vintage","k.format":"Format","k.table":"At the table","k.avail":"Available","k.made":"Made in","k.notes":"Tasting notes","k.olives":"Olives","k.harvest":"Harvest",
+    "foot.tag":"A ship. A land. A return.","foot.explore":"Explore","foot.find":"Find us","rights":"© 2026 L'Argo — Largo d'Abruzzo"
+  },
+  it: {
+    "nav.home":"Home","nav.wine":"Vino e Olio","nav.place":"Il Luogo","nav.region":"Il Territorio","nav.notes":"Taccuino","nav.season":"La Stagione","nav.contact":"Contatti",
+    "home.label":"Abruzzo, Italia","home.tag":"Non una fuga. Un passaggio verso qualcosa di più vero. Vino, olio, terra, silenzio.","home.cta":"Scopri","scroll":"Scorri",
+    "story.label":"La Storia","story.h":"Una nave che porta.<br><em>Un luogo che aspetta.</em>",
+    "story.p1":"Nell'antica Grecia l'Argo non era una nave qualunque. Costruita con legno divino e guidata dagli dèi, portò il suo equipaggio verso qualcosa di grande valore: non solo una meta, ma una trasformazione.",
+    "story.p2":"Questo è L'Argo. Non una destinazione rumorosa, ma una nave silenziosa: una fattoria in Abruzzo che accoglie chi ha camminato a lungo ed è pronto per qualcosa di vero.",
+    "make.label":"Cosa facciamo","make.h":"Dalla stessa collina.","make.wine":"Vino","make.wine.p":"Rosso, bianco e rosato, in piccola quantità.","make.oil":"Olio d'oliva","make.oil.p":"Franto a Carunchio. Fresco, caldo, speziato.","make.table":"A tavola","make.table.p":"Arrosticini, pizza, passata. Ciò che la fattoria ci dà da mangiare.",
+    "season.label":"La Stagione","season.h":"L'anno che gira.","season.p":"Potatura, germogliamento, vendemmia, molitura. Segui la fattoria mese per mese, in un calendario che puoi far girare.","season.cta":"Vedi la stagione",
+    "region.label":"Il Territorio","region.h":"Monti Frentani.<br><em>Valle del Trigno.</em>","region.p":"L'Argo si trova a Carunchio, tra le colline del Treste e del Trigno. Un territorio di borghi antichi, fiumi e cucina lenta, che vogliamo condividere.","region.cta":"Esplora il territorio",
+    "gal.label":"Momenti","contact.label":"Contatti","contact.h":"Pronto ad arrivare?","contact.p":"Scrivici per organizzare una visita, ordinare vino o olio, o semplicemente per saperne di più su L'Argo.",
+    "f.name":"Il tuo nome","f.email":"La tua email","f.msg":"Il tuo messaggio","f.send":"Invia messaggio","f.about":"Ti scrivo per","f.visit":"Una visita","f.wine":"Vino","f.oil":"Olio d'oliva","f.other":"Altro",
+    "f.ok":"Si dovrebbe aprire la tua app di posta con il messaggio pronto. Se non succede, scrivici direttamente all'indirizzo qui sotto.",
+    "wine.label":"Vino e Olio","wine.h":"Vino onesto.<br><em>Olio fresco.</em>","wine.p":"Piccole quantità, fatte a mano. I vini sono elencati per annata.","wine.draft":"Bozza — i dettagli tra parentesi quadre sono ancora da confermare.",
+    "wine.oil.label":"Olio d'oliva","wine.enq":"Chiedi informazioni","now":"Disponibile ora","soon":"maggio 2027 (da confermare)",
+    "k.blend":"Uvaggio","k.vintage":"Annata","k.format":"Formato","k.table":"A tavola","k.avail":"Disponibile","k.made":"Vinificazione","k.notes":"Note di degustazione","k.olives":"Olive","k.harvest":"Raccolta",
+    "foot.tag":"Una nave. Una terra. Un ritorno.","foot.explore":"Esplora","foot.find":"Dove siamo","rights":"© 2026 L'Argo — Largo d'Abruzzo"
+  },
+  pl: {
+    "nav.home":"Start","nav.wine":"Wino i oliwa","nav.place":"Miejsce","nav.region":"Region","nav.notes":"Notatnik","nav.season":"Sezon","nav.contact":"Kontakt",
+    "home.label":"Abruzja, Włochy","home.tag":"Nie ucieczka. Przejście do czegoś bardziej prawdziwego. Wino, oliwa, ziemia, cisza.","home.cta":"Odkryj","scroll":"Przewiń",
+    "story.label":"Historia","story.h":"Statek, który niesie.<br><em>Miejsce, które czeka.</em>",
+    "story.p1":"W starożytnej Grecji Argo nie był zwykłym statkiem. Zbudowany z boskiego drewna i prowadzony przez bogów, wiózł załogę ku czemuś cennemu — nie tylko do celu, ale ku przemianie.",
+    "story.p2":"Tak jest z L'Argo. Nie głośny cel podróży, ale cichy statek — gospodarstwo w Abruzji, które przyjmuje tych, którzy długo szli i są gotowi na coś prawdziwego.",
+    "make.label":"Co robimy","make.h":"Z tego samego wzgórza.","make.wine":"Wino","make.wine.p":"Czerwone, białe i rosato, w małej ilości.","make.oil":"Oliwa","make.oil.p":"Tłoczona w Carunchio. Świeża, ciepła, korzenna.","make.table":"Przy stole","make.table.p":"Arrosticini, pizza, passata. To, czym karmi nas gospodarstwo.",
+    "season.label":"Sezon","season.h":"Rok w obrocie.","season.p":"Cięcie, pączkowanie, winobranie, tłoczenie. Śledź gospodarstwo miesiąc po miesiącu w kalendarzu, który można obracać.","season.cta":"Zobacz sezon",
+    "region.label":"Region","region.h":"Monti Frentani.<br><em>Valle del Trigno.</em>","region.p":"L'Argo leży w Carunchio, na wzgórzach między rzekami Treste i Trigno. To kraina starych wsi, rzek i powolnej kuchni, którą chcemy się dzielić.","region.cta":"Poznaj region",
+    "gal.label":"Chwile","contact.label":"Kontakt","contact.h":"Gotowi, by przybyć?","contact.p":"Napisz, aby umówić wizytę, zamówić wino lub oliwę albo po prostu dowiedzieć się więcej o L'Argo.",
+    "f.name":"Twoje imię","f.email":"Twój e-mail","f.msg":"Twoja wiadomość","f.send":"Wyślij wiadomość","f.about":"Piszę w sprawie","f.visit":"Wizyty","f.wine":"Wina","f.oil":"Oliwy","f.other":"Czegoś innego",
+    "f.ok":"Powinna otworzyć się Twoja aplikacja pocztowa z gotową wiadomością. Jeśli nie, napisz bezpośrednio na adres poniżej.",
+    "wine.label":"Wino i oliwa","wine.h":"Uczciwe wino.<br><em>Świeża oliwa.</em>","wine.p":"Małe ilości, robione ręcznie. Wina są ułożone według rocznika.","wine.draft":"Wersja robocza — szczegóły w nawiasach kwadratowych czekają na potwierdzenie.",
+    "wine.oil.label":"Oliwa","wine.enq":"Zapytaj o to","now":"Dostępne od ręki","soon":"maj 2027 (do potwierdzenia)",
+    "k.blend":"Skład","k.vintage":"Rocznik","k.format":"Format","k.table":"Do stołu","k.avail":"Dostępność","k.made":"Winifikacja","k.notes":"Nuty smakowe","k.olives":"Oliwki","k.harvest":"Zbiór",
+    "foot.tag":"Statek. Ziemia. Powrót.","foot.explore":"Odkrywaj","foot.find":"Gdzie jesteśmy","rights":"© 2026 L'Argo — Largo d'Abruzzo"
+  }
+};
+
+/* ---------- Products. Square brackets [..] = still to confirm (shown highlighted). ---------- */
+LARGO.products = [
+ {id:"rosso25",type:"red",img:"3-wine-07.jpg",avail:"now",
+  name:{en:"L'Argo Rosso 2025",it:"L'Argo Rosso 2025",pl:"L'Argo Rosso 2025"},
+  motto:{en:"The blend that started it.",it:"L'uvaggio da cui tutto è cominciato.",pl:"Kupaż, od którego wszystko się zaczęło."},
+  text:{en:"Sixty percent Montepulciano, forty percent from our old mixed vines. A full-bodied red with soft tannins and moderate acidity, and aromas of red cherry, spices and wild herbs. Made in small quantity. A red for the table, not for the trophy shelf.",
+        it:"Sessanta per cento Montepulciano, quaranta per cento dalle nostre vecchie viti miste. Un rosso di corpo, con tannini morbidi e acidità moderata, e profumi di ciliegia rossa, spezie ed erbe selvatiche. Prodotto in piccola quantità. Un rosso da tavola, non da vetrina.",
+        pl:"Sześćdziesiąt procent Montepulciano, czterdzieści procent z naszych starych, mieszanych nasadzeń. Pełne czerwone wino o miękkich taninach i umiarkowanej kwasowości, z aromatami czerwonej wiśni, przypraw i dzikich ziół. Powstało w małej ilości. Czerwone wino na stół, nie na półkę z trofeami."},
+  blend:{en:"60% Montepulciano, 40% old mixed vines",it:"60% Montepulciano, 40% vecchie viti miste",pl:"60% Montepulciano, 40% stare, mieszane nasadzenia"},
+  vintage:"2025",
+  table:{en:"arrosticini, grilled lamb, ragù, aged pecorino",it:"arrosticini, agnello alla brace, ragù, pecorino stagionato",pl:"arrosticini, jagnięcina z grilla, ragù, dojrzałe pecorino"}},
+ {id:"rosso26",type:"red",img:"3-wine-05.jpg",avail:"soon",
+  name:{en:"L'Argo Rosso 2026",it:"L'Argo Rosso 2026",pl:"L'Argo Rosso 2026"},
+  motto:{en:"One grape, nothing to hide behind.",it:"Un solo vitigno, niente dietro cui nascondersi.",pl:"Jeden szczep, nic do ukrycia."},
+  text:{en:"This year we had enough Montepulciano to make the red from it alone. It is the grape of Abruzzo: deep in colour, dark-fruited, firm. This is our most direct expression of it so far.",
+        it:"Quest'anno avevamo abbastanza Montepulciano per fare il rosso in purezza. È il vitigno dell'Abruzzo: colore intenso, frutto scuro, struttura decisa. Finora è la nostra espressione più diretta.",
+        pl:"W tym roku mieliśmy dość Montepulciano, by zrobić czerwone wyłącznie z niego. To szczep Abruzji: głęboki kolor, ciemne owoce, wyraźna struktura. To nasze najbardziej bezpośrednie wino do tej pory."},
+  blend:{en:"100% Montepulciano",it:"100% Montepulciano",pl:"100% Montepulciano"},
+  vintage:"2026",notes:{en:"[to follow when the wine is ready]",it:"[in arrivo quando il vino sarà pronto]",pl:"[pojawią się, gdy wino będzie gotowe]"},
+  table:{en:"roast meats, wild boar, mushrooms, hard cheeses",it:"arrosti, cinghiale, funghi, formaggi a pasta dura",pl:"pieczone mięsa, dzik, grzyby, twarde sery"}},
+ {id:"bianco26a",type:"white",img:"3-wine-02.jpg",avail:"soon",
+  name:{en:"L'Argo Bianco 2026 — Sempre Pieno",it:"L'Argo Bianco 2026 — Sempre Pieno",pl:"L'Argo Bianco 2026 — Sempre Pieno"},
+  motto:{en:"The grapes as they came in.",it:"L'uva così com'è arrivata.",pl:"Winogrona takie, jakie przyszły z winnicy."},
+  text:{en:"Trebbiano and our old mixed vines, pressed and moved straight into a sempre pieno, the steel tank whose floating lid keeps air away from the wine. No wood and no detours. A fresh, delicate white with a clean streak of acidity and mineral notes.",
+        it:"Trebbiano e le nostre vecchie viti miste, pressati e messi subito nel sempre pieno, il serbatoio d'acciaio con il coperchio galleggiante che tiene l'aria lontana dal vino. Niente legno, nessuna deviazione. Un bianco fresco e delicato, con una bella vena acida e note minerali.",
+        pl:"Trebbiano i nasze stare, mieszane nasadzenia, wytłoczone i od razu przelane do sempre pieno, stalowego zbiornika z pływającą pokrywą, która odcina wino od powietrza. Bez drewna i bez objazdów. Świeże, delikatne białe wino z przyjemną kwasowością i mineralnymi nutami."},
+  blend:{en:"60% Trebbiano, 40% old mixed vines",it:"60% Trebbiano, 40% vecchie viti miste",pl:"60% Trebbiano, 40% stare, mieszane nasadzenia"},
+  vintage:"2026",made:{en:"stainless steel (sempre pieno)",it:"acciaio inox (sempre pieno)",pl:"stal nierdzewna (sempre pieno)"},
+  table:{en:"grilled fish, brodetto, fresh cheeses, vegetable antipasti",it:"pesce alla griglia, brodetto, formaggi freschi, antipasti di verdure",pl:"ryba z grilla, brodetto, świeże sery, warzywne przystawki"}},
+ {id:"bianco26b",type:"white",img:"3-wine-04.jpg",avail:"soon",
+  name:{en:"L'Argo Bianco 2026 — [name for the second batch]",it:"L'Argo Bianco 2026 — [nome per la seconda partita]",pl:"L'Argo Bianco 2026 — [nazwa drugiej partii]"},
+  motto:{en:"The same grapes, a different road.",it:"Le stesse uve, un'altra strada.",pl:"Te same winogrona, inna droga."},
+  text:{en:"This batch spent two weeks in the “big red”, our large tank, before it was moved on. Same blend as its sibling, made a different way.",
+        it:"Questa partita ha passato due settimane nel «grande rosso», il nostro serbatoio grande, prima del travaso. Stesso uvaggio del fratello, fatto in un altro modo.",
+        pl:"Ta partia spędziła dwa tygodnie w „Dużym Czerwonym”, naszym dużym zbiorniku, zanim została przelana dalej. Ten sam skład co u bliźniaka, zrobiony inaczej."},
+  blend:{en:"60% Trebbiano, 40% old mixed vines",it:"60% Trebbiano, 40% vecchie viti miste",pl:"60% Trebbiano, 40% stare, mieszane nasadzenia"},
+  vintage:"2026",made:{en:"two weeks in the “big red” tank, then [__]",it:"due settimane nel serbatoio «grande rosso», poi [__]",pl:"dwa tygodnie w zbiorniku „Duży Czerwony”, potem [__]"},
+  notes:{en:"[to follow]",it:"[in arrivo]",pl:"[wkrótce]"},
+  table:{en:"white meats, baked fish, aged cheeses",it:"carni bianche, pesce al forno, formaggi stagionati",pl:"białe mięsa, pieczona ryba, dojrzałe sery"}},
+ {id:"rosato25",type:"rose",img:"3-wine-06.jpg",avail:"now",
+  name:{en:"L'Argo Rosato 2025",it:"L'Argo Rosato 2025",pl:"L'Argo Rosato 2025"},
+  motto:{en:"Between the two.",it:"A metà strada.",pl:"W pół drogi."},
+  text:{en:"Red and white grapes from last year's harvest, fermented together. Dry, light, agile and smooth, with gentle tannins. On the nose: delicate white flowers, small tart red fruits, and herbaceous and fresh almond notes.",
+        it:"Uve rosse e bianche della scorsa vendemmia, fermentate insieme. Secco, leggero, agile e morbido, con tannini gentili. Al naso: fiori bianchi delicati, piccoli frutti rossi aciduli, note erbacee e di mandorla fresca.",
+        pl:"Czerwone i białe winogrona z zeszłorocznych zbiorów, fermentowane razem. Wytrawne, lekkie, zwinne i gładkie, o łagodnych taninach. W nosie: delikatne białe kwiaty, drobne, cierpkie czerwone owoce, nuty ziołowe i świeżego migdała."},
+  blend:{en:"red and white grapes, fermented together [proportions]",it:"uve rosse e bianche, fermentate insieme [proporzioni]",pl:"czerwone i białe winogrona, fermentowane razem [proporcje]"},
+  vintage:"2025",
+  table:{en:"cured meats, pizza, tomato dishes, summer lunches",it:"salumi, pizza, piatti al pomodoro, pranzi estivi",pl:"wędliny, pizza, dania z pomidorami, letnie obiady"}},
+ {id:"oil",type:"oil",img:"4-olive-oil-06.jpg",avail:"oil",
+  name:{en:"L'Argo Olive Oil",it:"Olio d'oliva L'Argo",pl:"Oliwa z oliwek L'Argo"},
+  motto:{en:"Fresh, warm, spicy.",it:"Fresco, caldo, speziato.",pl:"Świeża, ciepła, korzenna."},
+  text:{en:"Oil from our own olives in Carunchio, Abruzzo. The 2026 oil was pressed on 14 November: fresh, warm, with spicy notes. We had the 2023 harvest analysed at the Centro Enologico Vastese in Vasto: acidity 0.28 against the 0.80 ceiling for extra virgin, peroxides 11.12 against a ceiling of 20, with intense fruitiness, medium bitterness and medium pungency. This year's olives are even better. The 2026 oil has not been analysed yet; we will publish the result here when it is.",
+        it:"Olio dalle nostre olive di Carunchio, in Abruzzo. L'olio 2026 è stato franto il 14 novembre: fresco, caldo, con note speziate. Abbiamo fatto analizzare la raccolta 2023 dal Centro Enologico Vastese di Vasto: acidità 0,28 contro il limite di 0,80 previsto per l'extravergine, perossidi 11,12 contro un limite di 20, con fruttato intenso, amaro medio e piccante medio. Le olive di quest'anno sono ancora migliori. L'olio 2026 non è ancora stato analizzato; pubblicheremo qui il risultato appena disponibile.",
+        pl:"Oliwa z naszych oliwek z Carunchio w Abruzji. Oliwę z 2026 roku wytłoczono 14 listopada: świeża, ciepła, z korzennymi nutami. Zbiór z 2023 roku oddaliśmy do analizy w Centro Enologico Vastese w Vasto: kwasowość 0,28 przy limicie 0,80 dla extra vergine, liczba nadtlenkowa 11,12 przy limicie 20, intensywna owocowość, średnia gorycz i średnia pikantność. Tegoroczne oliwki są jeszcze lepsze. Oliwa z 2026 roku nie została jeszcze zbadana; wynik opublikujemy tutaj, gdy tylko go otrzymamy."},
+  olives:{en:"[varieties]",it:"[varietà]",pl:"[odmiany]"},
+  harvest:{en:"2026, pressed 14 November at [mill]",it:"2026, molitura il 14 novembre presso [frantoio]",pl:"2026, tłoczenie 14 listopada w [tłoczni]"},
+  format:{en:"2 l tin · €25",it:"latta da 2 l · € 25",pl:"puszka 2 l · 25 €"},
+  table:{en:"raw on bruschetta, bean and chickpea soups, grilled vegetables, fish",it:"a crudo sulla bruschetta, zuppe di fagioli e ceci, verdure grigliate, pesce",pl:"na surowo na bruschetcie, zupy z fasoli i ciecierzycy, grillowane warzywa, ryby"}}
+];
+
+/* ---------- The Season: farm jobs. cat: vine | olive | garden | cellar | visit.  m = months (1-12). DRAFT. ---------- */
+LARGO.cats = {
+  vine:{label:{en:"Vineyard",it:"Vigna",pl:"Winnica"},c:"#6B7645"},
+  olive:{label:{en:"Olive grove",it:"Uliveto",pl:"Gaj oliwny"},c:"#9A8A2E"},
+  cellar:{label:{en:"Cellar",it:"Cantina",pl:"Piwnica"},c:"#722F37"},
+  land:{label:{en:"Land & garden",it:"Terra e orto",pl:"Ziemia i ogród"},c:"#C4673A"},
+  visit:{label:{en:"Come and see",it:"Vieni a vedere",pl:"Przyjedź zobaczyć"},c:"#4F7F8C"}
+};
+LARGO.months = {
+  en:["January","February","March","April","May","June","July","August","September","October","November","December"],
+  it:["Gennaio","Febbraio","Marzo","Aprile","Maggio","Giugno","Luglio","Agosto","Settembre","Ottobre","Novembre","Dicembre"],
+  pl:["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"]
+};
+LARGO.monthImg = ["5-place-06.jpg","1-hero-02.jpg","3-wine-10.jpg","2-story-04.jpg","5-place-08.jpg","5-place-09.jpg","1-hero-05.jpg","1-hero-09.jpg","3-wine-02.jpg","4-olive-oil-01.jpg","4-olive-oil-06.jpg","5-place-02.jpg"];
+LARGO.jobs = [
+ {cat:"vine",from:1,to:2,t:{en:"Winter pruning begins",it:"Inizia la potatura invernale",pl:"Początek cięcia zimowego"},d:{en:"The most important conversation of the year: shaping each vine for the season ahead.",it:"La conversazione più importante dell'anno: dare forma a ogni vite per la stagione che viene.",pl:"Najważniejsza rozmowa roku: kształtowanie każdej winorośli na nadchodzący sezon."}},
+ {cat:"vine",from:3,to:3,t:{en:"Pruning ends, tying down",it:"Fine potatura e legatura",pl:"Koniec cięcia, wiązanie"},d:{en:"The last cuts, and the canes are tied to the wires.",it:"Gli ultimi tagli, poi i tralci vengono legati ai fili.",pl:"Ostatnie cięcia, pędy przywiązywane do drutów."}},
+ {cat:"vine",from:4,to:4,t:{en:"Budbreak",it:"Germogliamento",pl:"Pączkowanie"},d:{en:"The first green shoots appear. One of the most beautiful moments of the year to witness.",it:"Compaiono i primi germogli verdi. Uno dei momenti più belli dell'anno.",pl:"Pojawiają się pierwsze zielone pędy. Jeden z najpiękniejszych momentów roku."}},
+ {cat:"vine",from:4,to:8,t:{en:"Vineyard treatments [to confirm]",it:"Trattamenti in vigna [da confermare]",pl:"Zabiegi w winnicy [do potwierdzenia]"},d:{en:"Careful, regular rounds to protect the vines. [Add your own approach here.]",it:"Passaggi attenti e regolari per proteggere le viti. [Aggiungi qui il vostro metodo.]",pl:"Staranne, regularne zabiegi chroniące winorośl. [Dodaj tu swój sposób pracy.]"}},
+ {cat:"vine",from:5,to:5,t:{en:"Flowering",it:"Fioritura",pl:"Kwitnienie"},d:{en:"The vines flower and the air around the vineyard changes. This is when the year's wine is truly decided.",it:"Le viti fioriscono e l'aria cambia. È qui che si decide davvero il vino dell'anno.",pl:"Winorośl kwitnie, a powietrze wokół winnicy się zmienia. Tu naprawdę rozstrzyga się wino roku."}},
+ {cat:"vine",from:6,to:6,t:{en:"Fruit set & canopy work",it:"Allegagione e lavoro sulla chioma",pl:"Zawiązywanie owoców i praca z listowiem"},d:{en:"Tiny grapes form. We manage the leaves to balance sun and air around the clusters.",it:"Si formano i piccoli acini. Gestiamo le foglie per bilanciare sole e aria attorno ai grappoli.",pl:"Tworzą się małe jagody. Regulujemy liście, by zrównoważyć słońce i powietrze wokół gron."}},
+ {cat:"vine",from:7,to:7,t:{en:"Veraison",it:"Invaiatura",pl:"Zmiana barwy jagód"},d:{en:"The grapes shift from green to red. One of the most spectacular things to see in a vineyard.",it:"Gli acini passano dal verde al rosso. Una delle cose più spettacolari in una vigna.",pl:"Jagody zmieniają kolor z zielonego na czerwony. Jeden z najbardziej spektakularnych widoków w winnicy."}},
+ {cat:"vine",from:8,to:8,t:{en:"Waiting & watching",it:"Attendere e osservare",pl:"Czekanie i obserwacja"},d:{en:"The heat of August. We taste the grapes and wait for the right moment.",it:"Il caldo d'agosto. Assaggiamo l'uva e aspettiamo il momento giusto.",pl:"Sierpniowy upał. Próbujemy winogron i czekamy na właściwy moment."}},
+ {cat:"vine",from:9,to:10,t:{en:"Vendemmia — the harvest",it:"Vendemmia",pl:"Winobranie"},d:{en:"The heart of the year. Grapes are picked by hand, crate by crate. Come and join us.",it:"Il cuore dell'anno. L'uva si raccoglie a mano, cassetta dopo cassetta. Vieni a unirti a noi.",pl:"Serce roku. Winogrona zbieramy ręcznie, skrzynka po skrzynce. Przyjedź i dołącz."}},
+ {cat:"cellar",from:9,to:10,t:{en:"Crush, press, ferment",it:"Pigiatura, pressatura, fermentazione",pl:"Tłoczenie i fermentacja"},d:{en:"The grapes begin their transformation in the old press and the tanks. The cellar fills with sound and warmth.",it:"L'uva comincia la sua trasformazione nel vecchio torchio e nei serbatoi. La cantina si riempie di suoni e calore.",pl:"Winogrona zaczynają przemianę w starej prasie i zbiornikach. Piwnica wypełnia się dźwiękiem i ciepłem."}},
+ {cat:"cellar",from:11,to:12,t:{en:"Racking & resting",it:"Travasi e riposo",pl:"Przelewanie i odpoczynek"},d:{en:"The new wines settle. We monitor, taste and wait.",it:"I vini nuovi si assestano. Controlliamo, assaggiamo e aspettiamo.",pl:"Nowe wina się układają. Obserwujemy, próbujemy i czekamy."}},
+ {cat:"cellar",from:1,to:3,t:{en:"Ageing & tasting",it:"Affinamento e assaggi",pl:"Dojrzewanie i degustacje"},d:{en:"The wines rest through the cold months.",it:"I vini riposano durante i mesi freddi.",pl:"Wina odpoczywają przez zimne miesiące."}},
+ {cat:"cellar",from:4,to:5,t:{en:"Bottling [to confirm]",it:"Imbottigliamento [da confermare]",pl:"Butelkowanie [do potwierdzenia]"},d:{en:"The new vintage is bottled and labelled. 2026 wines are planned for May 2027.",it:"La nuova annata viene imbottigliata ed etichettata. I vini 2026 sono previsti per maggio 2027.",pl:"Nowy rocznik jest butelkowany i etykietowany. Wina 2026 planowane na maj 2027."}},
+ {cat:"olive",from:2,to:3,t:{en:"Olive pruning",it:"Potatura degli ulivi",pl:"Cięcie drzew oliwnych"},d:{en:"Opening up the trees to light and air.",it:"Aprire le piante a luce e aria.",pl:"Otwieranie koron drzew na światło i powietrze."}},
+ {cat:"olive",from:5,to:6,t:{en:"Olive blossom",it:"Fioritura dell'olivo",pl:"Kwitnienie oliwek"},d:{en:"Tiny flowers that decide the crop.",it:"Piccoli fiori che decidono il raccolto.",pl:"Drobne kwiaty, które decydują o plonie."}},
+ {cat:"olive",from:10,to:11,t:{en:"Olive harvest & pressing",it:"Raccolta delle olive e molitura",pl:"Zbiór oliwek i tłoczenie"},d:{en:"Nets spread under the trees, olives picked by hand and pressed within hours. This year's oil was pressed on 14 November.",it:"Reti stese sotto gli alberi, olive raccolte a mano e franto in poche ore. L'olio di quest'anno è stato franto il 14 novembre.",pl:"Siatki pod drzewami, oliwki zbierane ręcznie i tłoczone w ciągu godzin. Tegoroczną oliwę wytłoczono 14 listopada."}},
+ {cat:"land",from:3,to:4,t:{en:"Orchard & soil work",it:"Frutteto e lavori sul terreno",pl:"Sad i prace na glebie"},d:{en:"Peach blossom, soil preparation, the land wakes slowly.",it:"Fiori di pesco, preparazione del terreno: la terra si sveglia piano.",pl:"Kwitnące brzoskwinie, przygotowanie gleby — ziemia budzi się powoli."}},
+ {cat:"land",from:5,to:5,t:{en:"Meadow in bloom",it:"Il prato in fiore",pl:"Kwitnąca łąka"},d:{en:"Wild orchids and grasses between the olive trees.",it:"Orchidee selvatiche e erbe tra gli ulivi.",pl:"Dzikie storczyki i trawy między drzewami oliwnymi."}},
+ {cat:"land",from:6,to:9,t:{en:"The kitchen garden",it:"L'orto",pl:"Ogród warzywny"},d:{en:"Tomatoes for the passata, peppers, sunflowers at the edge of the field. [Edit to match your garden.]",it:"Pomodori per la passata, peperoni, girasoli ai bordi del campo. [Modifica secondo il tuo orto.]",pl:"Pomidory na passatę, papryka, słoneczniki na skraju pola. [Dostosuj do swojego ogrodu.]"}},
+ {cat:"land",from:12,to:2,t:{en:"Dormancy — the land rests",it:"Riposo — la terra si ferma",pl:"Spoczynek — ziemia odpoczywa"},d:{en:"Bare vines, woodsmoke, sometimes snow on the hills. The farm is quiet.",it:"Viti spoglie, fumo di legna, a volte neve sulle colline. La fattoria è silenziosa.",pl:"Gołe winorośle, dym z drewna, czasem śnieg na wzgórzach. W gospodarstwie panuje cisza."}},
+ {cat:"visit",from:12,to:2,t:{en:"Best for silence",it:"Il meglio per il silenzio",pl:"Najlepsze na ciszę"},d:{en:"The best time to visit for solitude, fires and long walks. [Confirm visit availability.]",it:"Il momento migliore per solitudine, fuochi e lunghe passeggiate. [Confermare la disponibilità per le visite.]",pl:"Najlepszy czas na samotność, ogień i długie spacery. [Potwierdź dostępność wizyt.]"}},
+ {cat:"visit",from:4,to:5,t:{en:"Come for budbreak & blossom",it:"Vieni per germogli e fioriture",pl:"Przyjedź na pączkowanie i kwitnienie"},d:{en:"Spring light, green shoots, flowers everywhere.",it:"Luce di primavera, germogli verdi, fiori ovunque.",pl:"Wiosenne światło, zielone pędy, kwiaty wszędzie."}},
+ {cat:"visit",from:9,to:11,t:{en:"Come for the harvest",it:"Vieni per la raccolta",pl:"Przyjedź na zbiory"},d:{en:"Join the grape and olive harvests. [Confirm if you welcome helpers.]",it:"Partecipa alla vendemmia e alla raccolta delle olive. [Confermare se accogliete aiutanti.]",pl:"Dołącz do winobrania i zbioru oliwek. [Potwierdź, czy przyjmujecie pomocników.]"}}
+];
